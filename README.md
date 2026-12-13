@@ -13,8 +13,7 @@ I build full-stack applications and I’m working toward C++ systems and low-lat
 |:--|:--|:--|
 | [**SharePlate**](https://github.com/atalattim/SharePlate) | Food-waste redistribution platform with role-based access for donors, NGOs, volunteers and admins | Java 21, Spring Boot, MySQL |
 | [**SevaGuide AI**](https://github.com/atalattim/sevaguide-ai) | Independent guide to Indian government services, Karnataka first (phase 1) | Next.js, Prisma, PostgreSQL |
-| [**PlacePrepAI**](https://github.com/atalattim/placeprep) | Placement-preparation platform with AI tools for students | Next.js, Prisma, PostgreSQL |
-| [**SpendWise Student**](https://github.com/atalattim/Spendwise) | Local-first Android expense tracker with CSV import and export | React Native, Expo |
+
 
 ## Toolkit
 
