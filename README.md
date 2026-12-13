@@ -3,9 +3,9 @@
 ### Hi, I’m Maruti
 
 Second-year B.Tech CSE student at MS Ramaiah University of Applied Sciences, Bengaluru.  
-Founder of ARM Web and App Solutions. **Codeforces Expert (1600+).**
 
-I build full-stack applications and I’m working toward C++ systems and low-latency engineering.
+
+I build full-stack applications and I’m working toward java and low-latency engineering.
 
 ## Featured projects
 
