@@ -1,119 +1,27 @@
-<!--
-  Profile: https://github.com/atalattim
-  Replace the files in your existing `atalattim/atalattim` repository with this pack.
-  The metrics SVG is refreshed by .github/workflows/update-metrics.yml.
--->
+<img src="./assets/profile-banner.svg" width="100%" alt="Maruti Atalatti, Computer Science student and developer" />
 
-<div align="center">
-  <img src="./assets/profile-banner.svg" width="100%" alt="Maruti Atalatti — Computer Science student developer banner" />
+### Hi, I’m Maruti
 
-  <br />
+Second-year B.Tech CSE student at MS Ramaiah University of Applied Sciences, Bengaluru.  
+Founder of ARM Web and App Solutions. **Codeforces Expert (1600+).**
 
-  <a href="https://github.com/atalattim">
-    <img src="https://img.shields.io/badge/GITHUB-@atalattim-0B0F17?style=for-the-badge&amp;logo=github&amp;logoColor=67E8F9" alt="GitHub profile" />
-  </a>
-  <a href="https://marutiatalatti.netlify.app/">
-    <img src="https://img.shields.io/badge/PORTFOLIO-Explore-0B0F17?style=for-the-badge&amp;logo=firefoxbrowser&amp;logoColor=67E8F9" alt="Portfolio website" />
-  </a>
-  <a href="https://github.com/atalattim?tab=repositories">
-    <img src="https://img.shields.io/badge/REPOSITORIES-View%20code-0B0F17?style=for-the-badge&amp;logo=github&amp;logoColor=C4B5FD" alt="Public repositories" />
-  </a>
+I build full-stack applications and I’m working toward C++ systems and low-latency engineering.
 
-  <br /><br />
+## Featured projects
 
-  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&amp;weight=500&amp;size=16&amp;duration=2600&amp;pause=900&amp;color=67E8F9&amp;center=true&amp;vCenter=true&amp;width=700&amp;lines=LEARNING+IN+PUBLIC;TURNING+IDEAS+INTO+PROJECTS;BUILDING+SKILLS+ONE+COMMIT+AT+A+TIME" alt="Learning in public — turning ideas into projects — building skills one commit at a time" />
-</div>
+| Project | What it is | Built with |
+|:--|:--|:--|
+| [**SharePlate**](https://github.com/atalattim/SharePlate) | Food-waste redistribution platform with role-based access for donors, NGOs, volunteers and admins | Java 21, Spring Boot, MySQL |
+| [**SevaGuide AI**](https://github.com/atalattim/sevaguide-ai) | Independent guide to Indian government services, Karnataka first (phase 1) | Next.js, Prisma, PostgreSQL |
+| [**PlacePrepAI**](https://github.com/atalattim/placeprep) | Placement-preparation platform with AI tools for students | Next.js, Prisma, PostgreSQL |
+| [**SpendWise Student**](https://github.com/atalattim/Spendwise) | Local-first Android expense tracker with CSV import and export | React Native, Expo |
 
----
+## Toolkit
 
-## `01 / PROFILE` — Curious by default. Practical by choice.
+**Languages:** Java, C, C++, Python, TypeScript, JavaScript  
+**Frameworks:** Spring Boot, Next.js, React, React Native  
+**Data and tools:** PostgreSQL, MySQL, Git, Docker
 
-Hey, I'm **Maruti Ranganatha Atalatti** — a **B.Tech Computer Science and Engineering student** focused on strengthening fundamentals and building practical software projects.
+## Connect
 
-I use this profile to document what I'm learning, share projects, and keep improving through practice. I'm working toward becoming internship-ready through better problem-solving, clear project documentation, and consistent development habits.
-
-<table>
-  <tr>
-    <td width="50%" valign="top">
-      <strong>NOW</strong><br />
-      Learning C and Python fundamentals, exploring frontend development, and practicing Git/GitHub.
-    </td>
-    <td width="50%" valign="top">
-      <strong>NEXT</strong><br />
-      Build complete projects, improve data-structures/problem-solving skills, and prepare for internships and placements.
-    </td>
-  </tr>
-</table>
-
-## `02 / TOOLKIT` — Current learning stack
-
-<div align="center">
-  <img src="https://skillicons.dev/icons?i=c,python,html,css,js,git,github,vscode&amp;theme=dark" alt="C, Python, HTML, CSS, JavaScript, Git, GitHub, and VS Code icons" />
-</div>
-
-<p align="center"><sub>Icons represent my learning toolkit, not a claim of expert-level proficiency.</sub></p>
-
-| Area | Current focus |
-|:--|:--|
-| **Programming** | C, Python |
-| **Web fundamentals** | HTML, CSS, JavaScript |
-| **Developer workflow** | Git, GitHub, Visual Studio Code |
-| **Professional goal** | Project-based learning and internship preparation |
-
-## `03 / SELECTED WORK` — Built, explored, improving
-
-<table>
-  <tr>
-    <td width="50%" valign="top">
-      <h3>◈ PlacePrepAI</h3>
-      <p>A placement-preparation platform project. Explore the source repository for its current architecture, setup instructions, and implementation details.</p>
-      <a href="https://github.com/atalattim/placeprep">
-        <img src="https://img.shields.io/badge/OPEN_SOURCE_REPOSITORY-0B0F17?style=for-the-badge&amp;logo=github&amp;logoColor=67E8F9" alt="Open PlacePrepAI source repository" />
-      </a>
-    </td>
-    <td width="50%" valign="top">
-      <h3>◈ Personal Portfolio</h3>
-      <p>A personal website and web-development work showcase. Visit the live site or browse its source repository.</p>
-      <a href="https://marutiatalatti.netlify.app/">
-        <img src="https://img.shields.io/badge/VISIT_LIVE_SITE-0B0F17?style=for-the-badge&amp;logo=firefoxbrowser&amp;logoColor=67E8F9" alt="Visit portfolio website" />
-      </a>
-      <br /><br />
-      <a href="https://github.com/atalattim/portfolio_website_maruti_atalatti">
-        <img src="https://img.shields.io/badge/VIEW_SOURCE-0B0F17?style=for-the-badge&amp;logo=github&amp;logoColor=C4B5FD" alt="View portfolio source repository" />
-      </a>
-    </td>
-  </tr>
-</table>
-
-## `04 / GITHUB SIGNAL` — Real activity, automatically refreshed
-
-<div align="center">
-  <img src="./github-metrics.svg" width="100%" alt="GitHub profile activity, repositories, language breakdown, and contribution calendar; generated by GitHub Actions" />
-</div>
-
-<sub>The metrics graphic is generated from public GitHub data by the included workflow. On first setup, the starter graphic above remains until the first successful run; afterward it refreshes daily. GitHub language statistics reflect repository contents, not proficiency.</sub>
-
-## `05 / LEARNING LOOP`
-
-```text
-READ  →  BUILD  →  TEST  →  DEBUG  →  DOCUMENT  →  REPEAT
-```
-
-- Strengthen programming fundamentals and problem-solving.
-- Build small, complete projects instead of collecting unfinished tutorials.
-- Write useful READMEs so projects are easier to run and review.
-- Keep improving my portfolio for internship and placement opportunities.
-
-## `06 / CONNECT`
-
-<div align="center">
-  <a href="https://github.com/atalattim"><img src="https://img.shields.io/badge/GitHub-Follow%20my%20work-0B0F17?style=for-the-badge&amp;logo=github&amp;logoColor=FFFFFF" alt="GitHub" /></a>
-  <a href="https://marutiatalatti.netlify.app/"><img src="https://img.shields.io/badge/Portfolio-See%20my%20work-0B0F17?style=for-the-badge&amp;logo=firefoxbrowser&amp;logoColor=67E8F9" alt="Portfolio" /></a>
-</div>
-
-<div align="center">
-  <br />
-  <sub><strong>STAY CURIOUS · SHIP SMALL · IMPROVE OFTEN</strong></sub>
-  <br /><br />
-  <img src="https://capsule-render.vercel.app/api?type=rect&amp;height=4&amp;color=0:67E8F9,50:818CF8,100:C4B5FD" width="100%" alt="Cyan-to-violet footer accent" />
-</div>
+[Portfolio](https://marutiatalatti.netlify.app/)
